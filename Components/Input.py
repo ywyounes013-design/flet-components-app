@@ -8,10 +8,11 @@ def Input(
         visible:bool=True, 
         bg='', 
         color='', 
-        w=200,
+        w=None,
         bor_col='',
         bor_rad=0,
         h=50,
+        expand:bool=False,
         key_type:ft.KeyboardType=None):
     return ft.TextField(
         value=text,
@@ -20,6 +21,7 @@ def Input(
         rtl=rtl,
         bgcolor=bg,
         color=color,
+        expand=expand,
         border_color=bor_col,
         border_radius=bor_rad,
         visible=visible,
